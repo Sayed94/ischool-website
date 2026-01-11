@@ -7,7 +7,7 @@ body {
 }
 
 .top-bar {
-  background: white;
+  background: grey;
   color: #333;
   display: flex;
   justify-content: space-between;
